@@ -7,7 +7,7 @@
 ---
 
 ### 🛠️ Tech Stack
-⚛️ React | 🟢 Node.js | 🚂 Express | 🍃 MongoDB | 💛 JavaScript | 🎨 HTML | 🎀 CSS
+⚛️ React | 🟢 Node.js | 🚂 Express.js | 🍃 MongoDB | 💛 JavaScript | 🎨 HTML | 🎀 CSS | 🐍 Python | 🤖 Generative AI | 🧠 LLMs | 🔗 LLM API Integration | 📚 RAG | 🔍 Embeddings | 🗄️ Vector Databases
 
 ---
 
