@@ -11,9 +11,8 @@
 
 ---
 
-
 ### 📫 Connect with me
-🔗 [LinkedIn](https://www.linkedin.com/in/ranjan-gupta-0bb0a2304?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) | 📧 ranjan7223@gmail.com
 
+🌐 [Portfolio](https://myportfolio-ten-rust-16.vercel.app) | 🔗 [LinkedIn](https://www.linkedin.com/in/ranjan-gupta-0bb0a2304/) | 📧 [Email](mailto:ranjan7223@gmail.com)
 ---
 
